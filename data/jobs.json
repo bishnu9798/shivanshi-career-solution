@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "title": "ITI Fitter Trainee",
+    "category": "ITI",
+    "location": "Adityapur",
+    "salary": 18,
+    "type": "Full-time",
+    "tags": ["Fresher", "Plant", "Training"]
+  },
+  {
+    "id": 2,
+    "title": "Mechanical Maintenance Engineer",
+    "category": "Mechanical",
+    "location": "Jamshedpur",
+    "salary": 42,
+    "type": "Full-time",
+    "tags": ["Maintenance", "Plant", "Diploma"]
+  },
+  {
+    "id": 3,
+    "title": "Electrical Technician",
+    "category": "Electrical",
+    "location": "Gamharia",
+    "salary": 28,
+    "type": "Full-time",
+    "tags": ["Panel", "Wiring", "Shift"]
+  },
+  {
+    "id": 4,
+    "title": "Automobile Assembly Operator",
+    "category": "Automobile",
+    "location": "Adityapur",
+    "salary": 22,
+    "type": "Contract",
+    "tags": ["Assembly", "Quality", "Line"]
+  },
+  {
+    "id": 5,
+    "title": "CNC Machine Operator",
+    "category": "CNC",
+    "location": "Jamshedpur",
+    "salary": 34,
+    "type": "Full-time",
+    "tags": ["CNC", "VMC", "Precision"]
+  },
+  {
+    "id": 6,
+    "title": "Telecom Field Executive",
+    "category": "Telecom",
+    "location": "Jharkhand",
+    "salary": 24,
+    "type": "Field",
+    "tags": ["Network", "Fiber", "Travel"]
+  },
+  {
+    "id": 7,
+    "title": "Customer Support Associate",
+    "category": "BPO",
+    "location": "Jamshedpur",
+    "salary": 20,
+    "type": "Full-time",
+    "tags": ["Voice", "Support", "Fresher"]
+  },
+  {
+    "id": 8,
+    "title": "IT Support Engineer",
+    "category": "IT",
+    "location": "Jamshedpur",
+    "salary": 38,
+    "type": "Full-time",
+    "tags": ["Desktop", "Network", "Ticketing"]
+  },
+  {
+    "id": 9,
+    "title": "Graduate Engineer Trainee",
+    "category": "Engineering",
+    "location": "Adityapur",
+    "salary": 32,
+    "type": "Full-time",
+    "tags": ["GET", "Production", "Quality"]
+  },
+  {
+    "id": 10,
+    "title": "Fresher Hiring Drive",
+    "category": "Fresher",
+    "location": "Jamshedpur",
+    "salary": 16,
+    "type": "Walk-in",
+    "tags": ["Immediate", "Training", "Multiple"]
+  }
+]

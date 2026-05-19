@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Holographic Office Map</title>
+  <desc id="desc">A cinematic abstract map visual for Shivanshi Career Solution's Adityapur office.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="75%">
+      <stop offset="0%" stop-color="#13365e"/>
+      <stop offset="45%" stop-color="#071626"/>
+      <stop offset="100%" stop-color="#030711"/>
+    </radialGradient>
+    <linearGradient id="road" x1="0%" x2="100%" y1="0%" y2="100%">
+      <stop offset="0%" stop-color="#55e7ff"/>
+      <stop offset="55%" stop-color="#2277ff"/>
+      <stop offset="100%" stop-color="#ff5ea8"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <pattern id="grid" width="45" height="45" patternUnits="userSpaceOnUse">
+      <path d="M45 0H0v45" fill="none" stroke="#d9e5f5" stroke-opacity=".08"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <rect width="900" height="900" fill="url(#grid)"/>
+  <g opacity=".24">
+    <circle cx="450" cy="450" r="340" fill="none" stroke="#55e7ff"/>
+    <circle cx="450" cy="450" r="240" fill="none" stroke="#ff5ea8"/>
+    <circle cx="450" cy="450" r="140" fill="none" stroke="#75f0a0"/>
+  </g>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)">
+    <path d="M90 640c150-80 205-75 288-16 96 68 157 33 231-92 46-78 97-112 200-116" stroke="url(#road)" stroke-width="10"/>
+    <path d="M153 238c112 42 176 102 205 180 48 129 128 169 271 126" stroke="#55e7ff" stroke-opacity=".62" stroke-width="6"/>
+    <path d="M242 785c76-137 164-212 264-224 96-12 183-76 261-193" stroke="#ff5ea8" stroke-opacity=".55" stroke-width="5"/>
+  </g>
+  <g fill="#d9e5f5" opacity=".8">
+    <circle cx="158" cy="238" r="5"/>
+    <circle cx="358" cy="418" r="5"/>
+    <circle cx="506" cy="561" r="5"/>
+    <circle cx="762" cy="368" r="5"/>
+    <circle cx="450" cy="450" r="7" fill="#55e7ff"/>
+  </g>
+  <g transform="translate(410 382)" filter="url(#glow)">
+    <path d="M40 0c38 0 68 30 68 68 0 52-68 132-68 132S-28 120-28 68C-28 30 2 0 40 0Z" fill="#55e7ff" fill-opacity=".16" stroke="#55e7ff" stroke-width="4"/>
+    <circle cx="40" cy="68" r="24" fill="#55e7ff"/>
+  </g>
+  <g opacity=".34" fill="#ffffff">
+    <rect x="116" y="338" width="88" height="56" rx="8"/>
+    <rect x="641" y="190" width="112" height="72" rx="8"/>
+    <rect x="612" y="674" width="150" height="88" rx="8"/>
+    <rect x="234" y="548" width="96" height="70" rx="8"/>
+  </g>
+</svg>
